@@ -1,0 +1,23 @@
+build/
+.move/
+.package-cache/
+.sui/
+Move.lock
+*.mv
+*.bcs
+
+# Local tool caches and configs
+.cache/
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# Sui CLI configuration
+sui_config/
+
+# Hardhat / node tooling (if used)
+node_modules/
+artifacts/
+cache/
+typechain/

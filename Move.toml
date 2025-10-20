@@ -1,0 +1,9 @@
+[package]
+name = "yggdrasil"
+version = "0.0.0"
+edition = "2024.beta"
+
+[addresses]
+wolf_den_labs = "0x0"
+
+[dependencies]
